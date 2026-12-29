@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       - name: Unzip and build
         run: |
-          unzip -q -o framed-auto-v4.zip -d src
+          unzip -q -o lumen-v1.zip -d src
           cd "$(dirname "$(find src -name gradlew | head -n 1)")"
           log="$GITHUB_WORKSPACE/build.log"
           if ! bash gradlew assembleDebug > "$log" 2>&1; then
